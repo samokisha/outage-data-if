@@ -21,7 +21,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "1.2": [
@@ -44,7 +44,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "2.1": [
@@ -59,15 +59,15 @@
               "status": 1
             },
             {
-              "shutdownHours": "16:00-18:00",
+              "shutdownHours": "16:00-17:00",
               "from": "16:00",
-              "to": "18:00",
+              "to": "17:00",
               "status": 1
             }
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "2.2": [
@@ -80,17 +80,11 @@
               "from": "12:30",
               "to": "16:00",
               "status": 1
-            },
-            {
-              "shutdownHours": "20:00-22:00",
-              "from": "20:00",
-              "to": "22:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "3.1": [
@@ -119,7 +113,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "3.2": [
@@ -148,7 +142,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "4.1": [
@@ -161,17 +155,11 @@
               "from": "12:30",
               "to": "16:00",
               "status": 1
-            },
-            {
-              "shutdownHours": "20:00-22:00",
-              "from": "20:00",
-              "to": "22:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "4.2": [
@@ -194,7 +182,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "5.1": [
@@ -211,7 +199,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "5.2": [
@@ -226,15 +214,15 @@
               "status": 1
             },
             {
-              "shutdownHours": "16:00-20:00",
+              "shutdownHours": "16:00-17:00",
               "from": "16:00",
-              "to": "20:00",
+              "to": "17:00",
               "status": 1
             }
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "6.1": [
@@ -257,7 +245,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ],
     "6.2": [
@@ -272,9 +260,9 @@
               "status": 1
             },
             {
-              "shutdownHours": "16:00-20:00",
+              "shutdownHours": "16:00-18:00",
               "from": "16:00",
-              "to": "20:00",
+              "to": "18:00",
               "status": 1
             },
             {
@@ -286,7 +274,7 @@
           ]
         },
         "createdAt": "28.11.2026 21:43",
-        "scheduleApprovedSince": "29.11.2026 15:38"
+        "scheduleApprovedSince": "29.11.2026 16:58"
       }
     ]
   }
