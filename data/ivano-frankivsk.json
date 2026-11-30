@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-11-30T03:00:52.268Z",
+  "lastUpdated": "2026-11-30T09:10:48.243Z",
   "fact": {
     "data": {
       "1795989600": {
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "29.11.2026 22:20",
+    "update": "30.11.2026 11:01",
     "today": 1795989600
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "29.11.2026 22:20"
+    "updateFact": "30.11.2026 11:01"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-11-30T03:00:52.268Z",
-    "attempt": 106
+    "at": "2026-11-30T09:10:48.243Z",
+    "attempt": 107
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "04e32b704c6df3cdddcf706885d238ffda98c60d6384904a8273dafe1582d1cf"
+    "contentHash": "f39eda63f6043d94d2553a769120c409033b7e08ef8aad414927df191a5da8e0"
   }
 }
