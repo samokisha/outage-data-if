@@ -15,7 +15,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "1.2": [
@@ -28,17 +28,11 @@
               "from": "13:00",
               "to": "16:30",
               "status": 1
-            },
-            {
-              "shutdownHours": "20:00-22:00",
-              "from": "20:00",
-              "to": "22:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "2.1": [
@@ -67,7 +61,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "2.2": [
@@ -84,7 +78,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "3.1": [
@@ -107,7 +101,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "3.2": [
@@ -130,7 +124,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "4.1": [
@@ -145,15 +139,15 @@
               "status": 1
             },
             {
-              "shutdownHours": "18:30-20:00",
+              "shutdownHours": "18:30-19:30",
               "from": "18:30",
-              "to": "20:00",
+              "to": "19:30",
               "status": 1
             }
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "4.2": [
@@ -176,7 +170,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "5.1": [
@@ -193,7 +187,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "5.2": [
@@ -222,7 +216,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "6.1": [
@@ -239,7 +233,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ],
     "6.2": [
@@ -262,7 +256,7 @@
           ]
         },
         "createdAt": "29.11.2026 20:23",
-        "scheduleApprovedSince": "30.11.2026 15:17"
+        "scheduleApprovedSince": "30.11.2026 19:48"
       }
     ]
   }
