@@ -492,10 +492,10 @@
   "lastUpdateStatus": {
     "status": "error",
     "ok": false,
-    "code": 503,
+    "code": 504,
     "message": "All 12 queues failed, previous data kept",
-    "at": "2026-12-01T04:00:56.216Z",
-    "attempt": 119
+    "at": "2026-12-01T04:11:00.354Z",
+    "attempt": 120
   },
   "meta": {
     "schemaVersion": "1.0.0",
