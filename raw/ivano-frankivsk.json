@@ -11,17 +11,38 @@
               "from": "10:30",
               "to": "13:00",
               "status": 1
-            },
-            {
-              "shutdownHours": "22:00-00:00",
-              "from": "22:00",
-              "to": "00:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "1.1": [
+            {
+              "shutdownHours": "08:00-11:00",
+              "from": "08:00",
+              "to": "11:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "20:00-22:00",
+              "from": "20:00",
+              "to": "22:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "1.2": [
@@ -44,7 +65,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "1.2": [
+            {
+              "shutdownHours": "06:00-08:00",
+              "from": "06:00",
+              "to": "08:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "11:00-15:00",
+              "from": "11:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "2.1": [
@@ -67,7 +115,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "2.1": [
+            {
+              "shutdownHours": "06:00-08:00",
+              "from": "06:00",
+              "to": "08:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "11:00-15:00",
+              "from": "11:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "2.2": [
@@ -96,7 +171,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "2.2": [
+            {
+              "shutdownHours": "08:00-11:00",
+              "from": "08:00",
+              "to": "11:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "20:00-22:00",
+              "from": "20:00",
+              "to": "22:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "3.1": [
@@ -109,17 +211,38 @@
               "from": "10:30",
               "to": "13:30",
               "status": 1
-            },
-            {
-              "shutdownHours": "22:00-00:00",
-              "from": "22:00",
-              "to": "00:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "3.1": [
+            {
+              "shutdownHours": "06:00-08:00",
+              "from": "06:00",
+              "to": "08:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "20:00-22:00",
+              "from": "20:00",
+              "to": "22:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "3.2": [
@@ -144,17 +267,32 @@
               "from": "15:00",
               "to": "16:30",
               "status": 1
-            },
-            {
-              "shutdownHours": "22:00-00:00",
-              "from": "22:00",
-              "to": "00:00",
-              "status": 1
             }
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "3.2": [
+            {
+              "shutdownHours": "11:00-15:00",
+              "from": "11:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "4.1": [
@@ -171,7 +309,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "4.1": [
+            {
+              "shutdownHours": "08:00-11:00",
+              "from": "08:00",
+              "to": "11:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "20:00-22:00",
+              "from": "20:00",
+              "to": "22:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "4.2": [
@@ -194,7 +359,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "4.2": [
+            {
+              "shutdownHours": "13:00-15:00",
+              "from": "13:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "22:00-00:00",
+              "from": "22:00",
+              "to": "00:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "5.1": [
@@ -217,7 +409,28 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "5.1": [
+            {
+              "shutdownHours": "11:00-15:00",
+              "from": "11:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "5.2": [
@@ -246,7 +459,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "5.2": [
+            {
+              "shutdownHours": "08:00-11:00",
+              "from": "08:00",
+              "to": "11:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "22:00-00:00",
+              "from": "22:00",
+              "to": "00:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "6.1": [
@@ -269,7 +509,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "6.1": [
+            {
+              "shutdownHours": "08:00-11:00",
+              "from": "08:00",
+              "to": "11:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "15:00-18:00",
+              "from": "15:00",
+              "to": "18:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "20:00-22:00",
+              "from": "20:00",
+              "to": "22:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ],
     "6.2": [
@@ -292,7 +559,34 @@
           ]
         },
         "createdAt": "01.12.2026 21:07",
-        "scheduleApprovedSince": "02.12.2026 19:49"
+        "scheduleApprovedSince": "02.12.2026 21:39"
+      },
+      {
+        "eventDate": "03.12.2026",
+        "queues": {
+          "6.2": [
+            {
+              "shutdownHours": "11:00-15:00",
+              "from": "11:00",
+              "to": "15:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "18:00-20:00",
+              "from": "18:00",
+              "to": "20:00",
+              "status": 1
+            },
+            {
+              "shutdownHours": "22:00-00:00",
+              "from": "22:00",
+              "to": "00:00",
+              "status": 1
+            }
+          ]
+        },
+        "createdAt": "02.12.2026 21:40",
+        "scheduleApprovedSince": "02.12.2026 21:40"
       }
     ]
   }
