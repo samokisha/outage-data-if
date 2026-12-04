@@ -15,7 +15,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "1.2": [
@@ -32,7 +32,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "2.1": [
@@ -41,15 +41,15 @@
         "queues": {
           "2.1": [
             {
-              "shutdownHours": "11:30-15:00",
-              "from": "11:30",
+              "shutdownHours": "12:00-15:00",
+              "from": "12:00",
               "to": "15:00",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "2.2": [
@@ -58,15 +58,15 @@
         "queues": {
           "2.2": [
             {
-              "shutdownHours": "09:00-11:30",
+              "shutdownHours": "09:00-10:30",
               "from": "09:00",
-              "to": "11:30",
+              "to": "10:30",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "3.1": [
@@ -75,15 +75,15 @@
         "queues": {
           "3.1": [
             {
-              "shutdownHours": "09:00-11:30",
+              "shutdownHours": "09:00-10:30",
               "from": "09:00",
-              "to": "11:30",
+              "to": "10:30",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "3.2": [
@@ -100,7 +100,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "4.1": [
@@ -109,15 +109,15 @@
         "queues": {
           "4.1": [
             {
-              "shutdownHours": "11:30-15:00",
-              "from": "11:30",
+              "shutdownHours": "12:00-15:00",
+              "from": "12:00",
               "to": "15:00",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "4.2": [
@@ -134,7 +134,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "5.1": [
@@ -151,7 +151,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "5.2": [
@@ -160,15 +160,15 @@
         "queues": {
           "5.2": [
             {
-              "shutdownHours": "11:30-15:00",
-              "from": "11:30",
+              "shutdownHours": "12:00-15:00",
+              "from": "12:00",
               "to": "15:00",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "6.1": [
@@ -185,7 +185,7 @@
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ],
     "6.2": [
@@ -194,15 +194,15 @@
         "queues": {
           "6.2": [
             {
-              "shutdownHours": "09:00-11:30",
+              "shutdownHours": "09:00-10:30",
               "from": "09:00",
-              "to": "11:30",
+              "to": "10:30",
               "status": 1
             }
           ]
         },
         "createdAt": "03.12.2026 21:09",
-        "scheduleApprovedSince": "04.12.2026 09:23"
+        "scheduleApprovedSince": "04.12.2026 10:23"
       }
     ]
   }
