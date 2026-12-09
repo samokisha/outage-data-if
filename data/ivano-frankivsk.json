@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-09T14:20:54.377Z",
+  "lastUpdated": "2026-12-09T16:30:57.530Z",
   "fact": {
     "data": {
       "1796767200": {
@@ -490,12 +490,12 @@
     "updateFact": "09.12.2026 16:16"
   },
   "lastUpdateStatus": {
-    "status": "error",
-    "ok": false,
-    "code": 503,
-    "message": "Partial fetch: 8/12 queues failed (1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1, 4.2), previous data kept",
-    "at": "2026-12-09T16:20:58.551Z",
-    "attempt": 226
+    "status": "parsed",
+    "ok": true,
+    "code": 200,
+    "message": null,
+    "at": "2026-12-09T16:30:57.530Z",
+    "attempt": 227
   },
   "meta": {
     "schemaVersion": "1.0.0",
