@@ -804,12 +804,12 @@
     "updateFact": "10.12.2026 21:48"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-10T19:50:47.026Z",
-    "attempt": 244
+    "status": "error",
+    "ok": false,
+    "code": 503,
+    "message": "All 12 queues failed, previous data kept",
+    "at": "2026-12-10T20:10:56.597Z",
+    "attempt": 245
   },
   "meta": {
     "schemaVersion": "1.0.0",
