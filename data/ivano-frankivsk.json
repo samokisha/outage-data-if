@@ -493,9 +493,9 @@
     "status": "error",
     "ok": false,
     "code": 504,
-    "message": "Partial fetch: 4/12 queues failed (5.1, 5.2, 6.1, 6.2), previous data kept",
-    "at": "2026-12-10T16:00:58.755Z",
-    "attempt": 239
+    "message": "All 12 queues failed, previous data kept",
+    "at": "2026-12-10T16:10:58.797Z",
+    "attempt": 240
   },
   "meta": {
     "schemaVersion": "1.0.0",
