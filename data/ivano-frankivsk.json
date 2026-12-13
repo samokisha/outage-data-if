@@ -490,12 +490,12 @@
     "updateFact": "12.12.2026 21:50"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-12T22:00:56.481Z",
-    "attempt": 283
+    "status": "error",
+    "ok": false,
+    "code": 504,
+    "message": "Partial fetch: 8/12 queues failed (1.1, 1.2, 2.1, 2.2, 3.1, 3.2, 4.1, 4.2), previous data kept",
+    "at": "2026-12-13T02:50:47.806Z",
+    "attempt": 284
   },
   "meta": {
     "schemaVersion": "1.0.0",
