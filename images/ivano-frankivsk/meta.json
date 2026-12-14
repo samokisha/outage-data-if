@@ -1,0 +1,66 @@
+{
+  "regionId": "ivano-frankivsk",
+  "renderedAt": "2026-12-14T18:31:51.813Z",
+  "scheduleUpdate": "14.12.2026 20:27",
+  "scheduleHash": "41974b1d494f290817a131d44885df2d371812756dc1cf20268cb2dce7ba388d",
+  "renderKey": "838e67f8164ffc462063e39401084c461bd903d3b2ed57a4b20fccb9685fe444",
+  "sourceRepo": "https://github.com/samokisha/outage-data-if",
+  "files": {
+    "gpv-1-1.png": {
+      "sha256": "5ad815d1f5796fd99270902779c27454c56afcd41de3306ebbd769fee1cfee79",
+      "bytes": 31116
+    },
+    "gpv-1-2.png": {
+      "sha256": "cb289bc71ef2f18b89abb21314d73dd4350e60574f9a27a28dfee027fbc77a8e",
+      "bytes": 30940
+    },
+    "gpv-2-1.png": {
+      "sha256": "41c9ac5c63afdf2592544e375fc1e246b1416757c81831201770746fe0cf9023",
+      "bytes": 31405
+    },
+    "gpv-2-2.png": {
+      "sha256": "87f6344913c0b744d6ba147921ec7cf08f7afad77881eeb69a225a003e1b5f45",
+      "bytes": 31056
+    },
+    "gpv-3-1.png": {
+      "sha256": "2eb05e16471cfea87e80dc4c0ceb8740f5308f1c829101c6c5c8827b52fd0ca3",
+      "bytes": 31249
+    },
+    "gpv-3-2.png": {
+      "sha256": "42019313892de8461b2bafdcca7b90481579507e1e991330982db51d38ff7694",
+      "bytes": 31768
+    },
+    "gpv-4-1.png": {
+      "sha256": "8171b6bdb07beca4c61013bf20a4b6afba7a937ea5b7b0446b67d5d57bd66879",
+      "bytes": 31003
+    },
+    "gpv-4-2.png": {
+      "sha256": "9b541bfd9ee164d8c9d881f625a0973b8f94f01028eec321e9ae66dc6f5751fc",
+      "bytes": 32637
+    },
+    "gpv-5-1.png": {
+      "sha256": "e2d2403f12b207e766b2c10ff0d0fc7f62fe62d2d7f227ff8428b872555e8f5f",
+      "bytes": 30585
+    },
+    "gpv-5-2.png": {
+      "sha256": "8e271fea460df0a835e8a173773e2a0a788875975abec0d748726566ff60fee8",
+      "bytes": 31260
+    },
+    "gpv-6-1.png": {
+      "sha256": "6821d80832198592a47e5c446e0f74579cc98174f04aacaf88efe7df5934fb49",
+      "bytes": 30485
+    },
+    "gpv-6-2.png": {
+      "sha256": "5f5e16bc2820c68d4fd932d6b5cd880cf653c9ef94ddf18165de6c161531aa55",
+      "bytes": 30702
+    },
+    "gpv-all-today.png": {
+      "sha256": "687d4ded02098fe110b1820777d1f2f1af19f87f155b8a733a670e18e2f1b520",
+      "bytes": 65601
+    },
+    "gpv-all-tomorrow.png": {
+      "sha256": "6c7ecde28962f7d541c697c0a5f8a218062d7b7c61250068dd602cc2cb61a81d",
+      "bytes": 27539
+    }
+  }
+}
