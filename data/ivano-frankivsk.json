@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-15T13:10:53.464Z",
+  "lastUpdated": "2026-12-15T14:10:45.137Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -153,9 +153,9 @@
           "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "no",
-          "19": "no",
-          "20": "no",
+          "18": "yes",
+          "19": "yes",
+          "20": "yes",
           "21": "yes",
           "22": "yes",
           "23": "yes",
@@ -178,7 +178,7 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "yes",
+          "17": "second",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -206,8 +206,8 @@
           "16": "yes",
           "17": "yes",
           "18": "no",
-          "19": "no",
-          "20": "no",
+          "19": "first",
+          "20": "yes",
           "21": "yes",
           "22": "yes",
           "23": "yes",
@@ -231,8 +231,8 @@
           "15": "yes",
           "16": "yes",
           "17": "yes",
-          "18": "no",
-          "19": "no",
+          "18": "yes",
+          "19": "second",
           "20": "no",
           "21": "yes",
           "22": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "15.12.2026 15:02",
+    "update": "15.12.2026 16:05",
     "today": 1797285600
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "15.12.2026 15:02"
+    "updateFact": "15.12.2026 16:05"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T13:10:53.464Z",
-    "attempt": 315
+    "at": "2026-12-15T14:10:45.137Z",
+    "attempt": 316
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "1f0bb965e949aeef5f177ff951d0a1eb887600ba3518f3bbfe7e809a3f52f2da"
+    "contentHash": "77e6bd55800df0254422e49c42e8f40490c73d20506160bbce310979385f20b5"
   }
 }
