@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-15T11:50:45.409Z",
+  "lastUpdated": "2026-12-15T12:50:53.794Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -47,7 +47,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -99,7 +99,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -125,7 +125,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -177,7 +177,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -281,7 +281,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "no",
+          "16": "yes",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "15.12.2026 13:32",
+    "update": "15.12.2026 14:48",
     "today": 1797285600
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "15.12.2026 13:32"
+    "updateFact": "15.12.2026 14:48"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T11:50:45.409Z",
-    "attempt": 313
+    "at": "2026-12-15T12:50:53.794Z",
+    "attempt": 314
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "e1c075a0f67e735d7960b7491200cabbcedbaaca8d4b108a2135d9e9ce86cd5e"
+    "contentHash": "f492bfbc82f58b052fe998f7e71ef6244fe5b7fef43e06d58ff2e818cefcecc8"
   }
 }
