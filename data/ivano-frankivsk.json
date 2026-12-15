@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-14T22:00:46.621Z",
+  "lastUpdated": "2026-12-15T06:40:46.987Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -40,8 +40,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
-          "10": "yes",
+          "9": "second",
+          "10": "no",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -68,8 +68,8 @@
           "8": "yes",
           "9": "no",
           "10": "no",
-          "11": "yes",
-          "12": "yes",
+          "11": "no",
+          "12": "first",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -92,8 +92,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "yes",
-          "10": "yes",
+          "9": "second",
+          "10": "no",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -199,9 +199,9 @@
           "9": "yes",
           "10": "yes",
           "11": "yes",
-          "12": "yes",
-          "13": "yes",
-          "14": "yes",
+          "12": "second",
+          "13": "no",
+          "14": "first",
           "15": "yes",
           "16": "yes",
           "17": "yes",
@@ -279,7 +279,7 @@
           "11": "yes",
           "12": "yes",
           "13": "yes",
-          "14": "yes",
+          "14": "second",
           "15": "no",
           "16": "no",
           "17": "no",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "14.12.2026 21:15",
+    "update": "15.12.2026 08:31",
     "today": 1797285600
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "14.12.2026 21:15"
+    "updateFact": "15.12.2026 08:31"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-14T22:00:46.621Z",
-    "attempt": 309
+    "at": "2026-12-15T06:40:46.987Z",
+    "attempt": 310
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "a186d2e851cfaf78469f432cce7ab972de2309856d91925de06865aac77f502c"
+    "contentHash": "e6d0360f1c8eb9249a656df81e2fe6ece45a180b415acf7a1b3c832abfe35a5b"
   }
 }
