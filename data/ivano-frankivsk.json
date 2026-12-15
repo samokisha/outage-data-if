@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-15T12:50:53.794Z",
+  "lastUpdated": "2026-12-15T13:10:53.464Z",
   "fact": {
     "data": {
       "1797285600": {
@@ -47,7 +47,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "yes",
+          "16": "second",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -100,7 +100,7 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -125,7 +125,7 @@
           "13": "yes",
           "14": "yes",
           "15": "yes",
-          "16": "yes",
+          "16": "second",
           "17": "no",
           "18": "yes",
           "19": "yes",
@@ -178,7 +178,7 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -282,7 +282,7 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "15.12.2026 14:48",
+    "update": "15.12.2026 15:02",
     "today": 1797285600
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "15.12.2026 14:48"
+    "updateFact": "15.12.2026 15:02"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-15T12:50:53.794Z",
-    "attempt": 314
+    "at": "2026-12-15T13:10:53.464Z",
+    "attempt": 315
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "f492bfbc82f58b052fe998f7e71ef6244fe5b7fef43e06d58ff2e818cefcecc8"
+    "contentHash": "1f0bb965e949aeef5f177ff951d0a1eb887600ba3518f3bbfe7e809a3f52f2da"
   }
 }
