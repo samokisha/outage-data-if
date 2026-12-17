@@ -490,12 +490,12 @@
     "updateFact": "17.12.2026 10:46"
   },
   "lastUpdateStatus": {
-    "status": "parsed",
-    "ok": true,
-    "code": 200,
-    "message": null,
-    "at": "2026-12-17T08:50:44.955Z",
-    "attempt": 339
+    "status": "error",
+    "ok": false,
+    "code": 403,
+    "message": "All 12 queues failed, previous data kept",
+    "at": "2026-12-17T09:20:52.039Z",
+    "attempt": 340
   },
   "meta": {
     "schemaVersion": "1.0.0",
