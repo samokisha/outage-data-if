@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-18T22:00:53.481Z",
+  "lastUpdated": "2026-12-19T05:50:47.882Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -118,8 +118,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "no",
-          "10": "no",
+          "9": "yes",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -144,8 +144,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "no",
-          "10": "no",
+          "9": "yes",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -170,8 +170,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "no",
-          "10": "no",
+          "9": "yes",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -196,8 +196,8 @@
           "6": "yes",
           "7": "yes",
           "8": "yes",
-          "9": "no",
-          "10": "no",
+          "9": "yes",
+          "10": "yes",
           "11": "yes",
           "12": "yes",
           "13": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "18.12.2026 22:47",
+    "update": "19.12.2026 07:48",
     "today": 1797631200
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "18.12.2026 22:47"
+    "updateFact": "19.12.2026 07:48"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-18T22:00:53.481Z",
-    "attempt": 361
+    "at": "2026-12-19T05:50:47.882Z",
+    "attempt": 362
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "7b722b164a184478abb06d2f3239e86ad2ff8106f11a9f4635462616c204a967"
+    "contentHash": "d2bd80cb825cc28aa2fcbe790bb6e514542d7e77ffb396dd2a933350b66093cd"
   }
 }
