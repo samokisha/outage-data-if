@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-19T05:50:47.882Z",
+  "lastUpdated": "2026-12-19T07:50:55.772Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -16,8 +16,8 @@
           "8": "yes",
           "9": "yes",
           "10": "yes",
-          "11": "no",
-          "12": "no",
+          "11": "yes",
+          "12": "yes",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -42,8 +42,8 @@
           "8": "yes",
           "9": "yes",
           "10": "yes",
-          "11": "no",
-          "12": "no",
+          "11": "yes",
+          "12": "yes",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -68,8 +68,8 @@
           "8": "yes",
           "9": "yes",
           "10": "yes",
-          "11": "no",
-          "12": "no",
+          "11": "yes",
+          "12": "yes",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -94,8 +94,8 @@
           "8": "yes",
           "9": "yes",
           "10": "yes",
-          "11": "no",
-          "12": "no",
+          "11": "yes",
+          "12": "yes",
           "13": "yes",
           "14": "yes",
           "15": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "19.12.2026 07:48",
+    "update": "19.12.2026 09:50",
     "today": 1797631200
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "19.12.2026 07:48"
+    "updateFact": "19.12.2026 09:50"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T05:50:47.882Z",
-    "attempt": 362
+    "at": "2026-12-19T07:50:55.772Z",
+    "attempt": 363
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "d2bd80cb825cc28aa2fcbe790bb6e514542d7e77ffb396dd2a933350b66093cd"
+    "contentHash": "a0dd31b1cf175e21efd3a509699e680e3674778481d978853f1f958fd4bfa012"
   }
 }
