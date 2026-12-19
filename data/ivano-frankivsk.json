@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-19T09:50:48.235Z",
+  "lastUpdated": "2026-12-19T11:50:53.378Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -124,8 +124,8 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
+          "15": "yes",
+          "16": "yes",
           "17": "yes",
           "18": "yes",
           "19": "yes",
@@ -150,8 +150,8 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
+          "15": "yes",
+          "16": "yes",
           "17": "yes",
           "18": "yes",
           "19": "yes",
@@ -176,8 +176,8 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
+          "15": "yes",
+          "16": "yes",
           "17": "yes",
           "18": "yes",
           "19": "yes",
@@ -202,8 +202,8 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
+          "15": "yes",
+          "16": "yes",
           "17": "yes",
           "18": "yes",
           "19": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "19.12.2026 11:45",
+    "update": "19.12.2026 13:49",
     "today": 1797631200
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "19.12.2026 11:45"
+    "updateFact": "19.12.2026 13:49"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T09:50:48.235Z",
-    "attempt": 364
+    "at": "2026-12-19T11:50:53.378Z",
+    "attempt": 365
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "5ec51d0ceb0e2abdc988f381d1d69b65616485a4ba9fc330ca8b583c8144ec07"
+    "contentHash": "8ac98d17c2dcf82cb8a802d97a678f1fe638aa6cc3c1b4027613edb88777b4a7"
   }
 }
