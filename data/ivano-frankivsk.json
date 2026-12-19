@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-19T11:50:53.378Z",
+  "lastUpdated": "2026-12-19T14:10:50.748Z",
   "fact": {
     "data": {
       "1797631200": {
@@ -22,8 +22,8 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
-          "18": "no",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -48,8 +48,8 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
-          "18": "no",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -74,8 +74,8 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
-          "18": "no",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -100,8 +100,8 @@
           "14": "yes",
           "15": "yes",
           "16": "yes",
-          "17": "no",
-          "18": "no",
+          "17": "yes",
+          "18": "yes",
           "19": "yes",
           "20": "yes",
           "21": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "19.12.2026 13:49",
+    "update": "19.12.2026 16:01",
     "today": 1797631200
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "19.12.2026 13:49"
+    "updateFact": "19.12.2026 16:01"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-19T11:50:53.378Z",
-    "attempt": 365
+    "at": "2026-12-19T14:10:50.748Z",
+    "attempt": 366
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "8ac98d17c2dcf82cb8a802d97a678f1fe638aa6cc3c1b4027613edb88777b4a7"
+    "contentHash": "2c0313a0138fe5770d52adbfd0e949eca65c78d85f8356a19512a3051e0291ab"
   }
 }
