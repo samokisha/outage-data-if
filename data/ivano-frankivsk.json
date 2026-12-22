@@ -1,7 +1,7 @@
 {
   "regionId": "ivano-frankivsk",
   "regionAffiliation": "Івано-Франківська область",
-  "lastUpdated": "2026-12-22T05:20:55.259Z",
+  "lastUpdated": "2026-12-22T12:10:48.096Z",
   "fact": {
     "data": {
       "1797890400": {
@@ -72,9 +72,9 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
-          "17": "no",
+          "15": "yes",
+          "16": "yes",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -98,9 +98,9 @@
           "12": "yes",
           "13": "yes",
           "14": "yes",
-          "15": "no",
-          "16": "no",
-          "17": "no",
+          "15": "yes",
+          "16": "yes",
+          "17": "yes",
           "18": "yes",
           "19": "yes",
           "20": "yes",
@@ -277,9 +277,9 @@
           "9": "yes",
           "10": "yes",
           "11": "yes",
-          "12": "no",
-          "13": "no",
-          "14": "no",
+          "12": "yes",
+          "13": "yes",
+          "14": "yes",
           "15": "yes",
           "16": "yes",
           "17": "yes",
@@ -303,9 +303,9 @@
           "9": "yes",
           "10": "yes",
           "11": "yes",
-          "12": "no",
-          "13": "no",
-          "14": "no",
+          "12": "yes",
+          "13": "yes",
+          "14": "yes",
           "15": "yes",
           "16": "yes",
           "17": "yes",
@@ -319,7 +319,7 @@
         }
       }
     },
-    "update": "22.12.2026 07:17",
+    "update": "22.12.2026 14:09",
     "today": 1797890400
   },
   "preset": {
@@ -487,18 +487,18 @@
       "msecond": "Світла можливо не буде другі 30 хв"
     },
     "data": {},
-    "updateFact": "22.12.2026 07:17"
+    "updateFact": "22.12.2026 14:09"
   },
   "lastUpdateStatus": {
     "status": "parsed",
     "ok": true,
     "code": 200,
     "message": null,
-    "at": "2026-12-22T05:20:55.259Z",
-    "attempt": 379
+    "at": "2026-12-22T12:10:48.096Z",
+    "attempt": 380
   },
   "meta": {
     "schemaVersion": "1.0.0",
-    "contentHash": "d047fdf03b8191cbdf6fcde6c81a26b62d4feab6fdd529c2cd8c78fee1944446"
+    "contentHash": "ad6986c8a9e02fcffc5685666e1be079546e8aa385a1064089615d33ace59daa"
   }
 }
